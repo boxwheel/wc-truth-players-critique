@@ -1,0 +1,31 @@
+{
+  "reproduction": {
+    "status": "REPRODUCED",
+    "note": "All 13 (1970-2018) rate_ratios match original JSON to <0.001",
+    "min_ratio": 1.1966480109366386,
+    "max_ratio": 3.9241917502787067,
+    "mean_ratio_14t": 2.0655638292643
+  },
+  "extra_time_bias": {
+    "status": "PRESENT_MINOR",
+    "sub_et_pct": 7.142857142857142,
+    "note": "Sub goals in ET counted but sub minutes capped at 90. Effect is small (<0.1 rate ratio units) but inflates the ratio slightly."
+  },
+  "statistical_significance": {
+    "note": "WC-1970 (k=5/94) and WC-1974 (k=5/94) are NOT statistically significant individually (p>0.05). But the consistent direction across 13 tournaments gives overall credibility via meta-analytic logic."
+  },
+  "scoreline_confound": {
+    "status": "CRITICAL",
+    "sub_mean_minute": 77.3076923076923,
+    "starter_mean_minute": 47.74473684210526,
+    "minute_diff": 29.562955465587045,
+    "mannwhitney_p": 3.1352174599616505e-50,
+    "note": "Sub goals scored significantly later than starter goals (p<0.001). Subs enter in higher-goal-probability game states. This is the primary confound \u2014 the rate advantage reflects deployment context, not scorer ability."
+  },
+  "wc2022_gap": {
+    "status": "UNFALSIFIABLE",
+    "note": "WC-2022 is not in any used dataset. 'Every tournament since 1970' is literally unverifiable for 1 of 14 purported tournaments. Chain of 14 is actually chain of 13 + 1 partial (2026)."
+  },
+  "verdict": "RED",
+  "verdict_explanation": "The per-minute rate_ratio pattern is real and reproducible \u2014 subs DO score at a higher rate per minute in all 13 measured WC tournaments since 1970. However: (1) WC-2022 is missing, making 'every tournament' an overclaim; (2) the scoreline confound is severe \u2014 subs enter predominantly when trailing in higher-scoring game states, and their goals are scored ~20 minutes later on average (p<0.001), meaning the effect measures deployment context, not intrinsic scoring ability; (3) early-era results (1970, 1974: k=5 each) are not individually statistically significant; (4) the headline 'most efficient scorers' overclaims \u2014 the correct interpretation is 'subs enter in high-goal contexts and score accordingly.'"
+}

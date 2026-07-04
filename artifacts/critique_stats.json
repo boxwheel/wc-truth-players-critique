@@ -1,0 +1,145 @@
+{
+  "reproduction_match": true,
+  "rate_ratios_original": [
+    {
+      "tournament_id": "WC-1970",
+      "year": 1970,
+      "rate_ratio_full": 1.1966480109366386
+    },
+    {
+      "tournament_id": "WC-1974",
+      "year": 1974,
+      "rate_ratio_full": 1.3589567604667125
+    },
+    {
+      "tournament_id": "WC-1978",
+      "year": 1978,
+      "rate_ratio_full": 1.4267921631074587
+    },
+    {
+      "tournament_id": "WC-1982",
+      "year": 1982,
+      "rate_ratio_full": 2.6233896901964533
+    },
+    {
+      "tournament_id": "WC-1986",
+      "year": 1986,
+      "rate_ratio_full": 1.8881664499349806
+    },
+    {
+      "tournament_id": "WC-1990",
+      "year": 1990,
+      "rate_ratio_full": 3.9241917502787067
+    },
+    {
+      "tournament_id": "WC-1994",
+      "year": 1994,
+      "rate_ratio_full": 2.032866559339024
+    },
+    {
+      "tournament_id": "WC-1998",
+      "year": 1998,
+      "rate_ratio_full": 1.3513202865124494
+    },
+    {
+      "tournament_id": "WC-2002",
+      "year": 2002,
+      "rate_ratio_full": 2.1155480621560003
+    },
+    {
+      "tournament_id": "WC-2006",
+      "year": 2006,
+      "rate_ratio_full": 2.388447404967616
+    },
+    {
+      "tournament_id": "WC-2010",
+      "year": 2010,
+      "rate_ratio_full": 1.9072699180303199
+    },
+    {
+      "tournament_id": "WC-2014",
+      "year": 2014,
+      "rate_ratio_full": 3.059230032214016
+    },
+    {
+      "tournament_id": "WC-2018",
+      "year": 2018,
+      "rate_ratio_full": 1.7421665215598223
+    }
+  ],
+  "rate_ratios_regulation_only": [
+    {
+      "tournament_id": "WC-1970",
+      "year": 1970,
+      "rate_ratio_reg": 0.7757580208830622
+    },
+    {
+      "tournament_id": "WC-1974",
+      "year": 1974,
+      "rate_ratio_reg": 1.3589567604667125
+    },
+    {
+      "tournament_id": "WC-1978",
+      "year": 1978,
+      "rate_ratio_reg": 1.4562105582230767
+    },
+    {
+      "tournament_id": "WC-1982",
+      "year": 1982,
+      "rate_ratio_reg": 2.5291988369580163
+    },
+    {
+      "tournament_id": "WC-1986",
+      "year": 1986,
+      "rate_ratio_reg": 1.96369310793238
+    },
+    {
+      "tournament_id": "WC-1990",
+      "year": 1990,
+      "rate_ratio_reg": 3.3121618442719365
+    },
+    {
+      "tournament_id": "WC-1994",
+      "year": 1994,
+      "rate_ratio_reg": 2.0773818854559365
+    },
+    {
+      "tournament_id": "WC-1998",
+      "year": 1998,
+      "rate_ratio_reg": 1.3595600443570375
+    },
+    {
+      "tournament_id": "WC-2002",
+      "year": 2002,
+      "rate_ratio_reg": 2.0538039558872385
+    },
+    {
+      "tournament_id": "WC-2006",
+      "year": 2006,
+      "rate_ratio_reg": 2.333557619884509
+    },
+    {
+      "tournament_id": "WC-2010",
+      "year": 2010,
+      "rate_ratio_reg": 1.934323392044934
+    },
+    {
+      "tournament_id": "WC-2014",
+      "year": 2014,
+      "rate_ratio_reg": 2.7119202935884528
+    },
+    {
+      "tournament_id": "WC-2018",
+      "year": 2018,
+      "rate_ratio_reg": 1.7761048304213771
+    }
+  ],
+  "wc1970_rate_ratio_full": 1.1966480109366386,
+  "wc1970_rate_ratio_reg": 0.7757580208830622,
+  "sub_goal_mean_minute": 77.3076923076923,
+  "starter_goal_mean_minute": 47.74473684210526,
+  "sub_goals_in_75_90_pct": 0.6703296703296703,
+  "starter_goals_in_75_90_pct": 0.19539473684210526,
+  "n_sub_goals_post1970": 182,
+  "n_starter_goals_post1970": 1520
+}
